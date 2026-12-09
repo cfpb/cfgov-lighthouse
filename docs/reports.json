@@ -1,29 +1,6 @@
 {
   "pages": {
     "www_consumerfinance_gov-_complaint_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/complaint/",
-        "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_complaint_-2026_11_07_00_12_24.report.json",
-          "summary": {
-            "performance": 0.91,
-            "accessibility": 1,
-            "best-practices": 1,
-            "seo": 0.92,
-            "pwa": 0.44
-          }
-        },
-        "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_complaint_-2026_11_07_00_27_20.report.json",
-          "summary": {
-            "performance": 0.88,
-            "accessibility": 1,
-            "best-practices": 1,
-            "seo": 0.93,
-            "pwa": 0.5
-          }
-        }
-      },
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/complaint/",
         "desktop": {
@@ -713,32 +690,32 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_find_a_housing_counselor_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/find-a-housing-counselor/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/complaint/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_find_a_housing_counselor_-2026_11_07_00_13_06.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_complaint_-2026_12_09_00_14_11.report.json",
           "summary": {
-            "performance": 0.96,
+            "performance": 0.99,
             "accessibility": 1,
             "best-practices": 1,
-            "seo": 1,
+            "seo": 0.92,
             "pwa": 0.44
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_find_a_housing_counselor_-2026_11_07_00_27_44.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_complaint_-2026_12_09_00_28_37.report.json",
           "summary": {
-            "performance": 0.97,
+            "performance": 0.98,
             "accessibility": 1,
             "best-practices": 1,
-            "seo": 1,
+            "seo": 0.93,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_find_a_housing_counselor_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/find-a-housing-counselor/",
         "desktop": {
@@ -1428,32 +1405,32 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_housing_housing_insecurity_help_for_renters_get_help_paying_rent_and_bills_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/housing/housing-insecurity/help-for-renters/get-help-paying-rent-and-bills/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/find-a-housing-counselor/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_housing_housing_insecurity_help_for_renters_get_help_paying_rent_and_bills_-2026_11_07_00_13_51.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_find_a_housing_counselor_-2026_12_09_00_14_38.report.json",
           "summary": {
-            "performance": 1,
+            "performance": 0.95,
             "accessibility": 1,
             "best-practices": 1,
-            "seo": 0.92,
+            "seo": 1,
             "pwa": 0.44
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_housing_housing_insecurity_help_for_renters_get_help_paying_rent_and_bills_-2026_11_07_00_28_42.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_find_a_housing_counselor_-2026_12_09_00_29_14.report.json",
           "summary": {
-            "performance": 0.84,
-            "accessibility": 0.92,
+            "performance": 1,
+            "accessibility": 1,
             "best-practices": 1,
-            "seo": 0.93,
+            "seo": 1,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_housing_housing_insecurity_help_for_renters_get_help_paying_rent_and_bills_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/housing/housing-insecurity/help-for-renters/get-help-paying-rent-and-bills/",
         "desktop": {
@@ -2143,32 +2120,32 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_learnmore_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/learnmore/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/housing/housing-insecurity/help-for-renters/get-help-paying-rent-and-bills/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_learnmore_-2026_11_07_00_14_14.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_housing_housing_insecurity_help_for_renters_get_help_paying_rent_and_bills_-2026_12_09_00_15_11.report.json",
           "summary": {
-            "performance": 1,
-            "accessibility": 0.98,
+            "performance": 0.87,
+            "accessibility": 1,
             "best-practices": 1,
-            "seo": 1,
+            "seo": 0.92,
             "pwa": 0.44
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_learnmore_-2026_11_07_00_28_53.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_housing_housing_insecurity_help_for_renters_get_help_paying_rent_and_bills_-2026_12_09_00_29_25.report.json",
           "summary": {
-            "performance": 1,
-            "accessibility": 0.98,
+            "performance": 0.84,
+            "accessibility": 0.92,
             "best-practices": 1,
-            "seo": 1,
+            "seo": 0.93,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_learnmore_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/learnmore/",
         "desktop": {
@@ -2858,32 +2835,32 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_consumer_tools_debt_collection_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/consumer-tools/debt-collection/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/learnmore/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_consumer_tools_debt_collection_-2026_11_07_00_14_49.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_learnmore_-2026_12_09_00_15_44.report.json",
           "summary": {
-            "performance": 0.95,
-            "accessibility": 1,
+            "performance": 1,
+            "accessibility": 0.98,
             "best-practices": 1,
-            "seo": 0.92,
+            "seo": 1,
             "pwa": 0.44
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_consumer_tools_debt_collection_-2026_11_07_00_29_28.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_learnmore_-2026_12_09_00_29_58.report.json",
           "summary": {
-            "performance": 0.75,
-            "accessibility": 1,
+            "performance": 0.93,
+            "accessibility": 0.98,
             "best-practices": 1,
-            "seo": 0.93,
+            "seo": 1,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_consumer_tools_debt_collection_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/consumer-tools/debt-collection/",
         "desktop": {
@@ -3573,32 +3550,32 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_data_research_consumer_complaints_search_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/consumer-tools/debt-collection/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_data_research_consumer_complaints_search_-2026_11_07_00_15_24.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_consumer_tools_debt_collection_-2026_12_09_00_16_17.report.json",
           "summary": {
-            "performance": 0.78,
-            "accessibility": 0.96,
-            "best-practices": 0.92,
-            "seo": 1,
+            "performance": 0.97,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 0.92,
             "pwa": 0.44
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_data_research_consumer_complaints_search_-2026_11_07_00_30_04.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_consumer_tools_debt_collection_-2026_12_09_00_30_43.report.json",
           "summary": {
-            "performance": 0.81,
+            "performance": 0.79,
             "accessibility": 1,
             "best-practices": 1,
-            "seo": 1,
+            "seo": 0.93,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_data_research_consumer_complaints_search_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/",
         "desktop": {
@@ -4288,32 +4265,32 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_consumer_tools_military_financial_lifecycle_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/consumer-tools/military-financial-lifecycle/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_consumer_tools_military_financial_lifecycle_-2026_11_07_00_16_03.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_data_research_consumer_complaints_search_-2026_12_09_00_17_05.report.json",
           "summary": {
-            "performance": 1,
-            "accessibility": 0.98,
-            "best-practices": 1,
-            "seo": 0.92,
+            "performance": 0.79,
+            "accessibility": 0.96,
+            "best-practices": 0.92,
+            "seo": 1,
             "pwa": 0.44
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_consumer_tools_military_financial_lifecycle_-2026_11_07_00_32_05.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_data_research_consumer_complaints_search_-2026_12_09_00_31_18.report.json",
           "summary": {
-            "performance": 0.93,
-            "accessibility": 0.98,
-            "best-practices": 1,
-            "seo": 0.93,
+            "performance": 0.61,
+            "accessibility": 0.96,
+            "best-practices": 0.92,
+            "seo": 1,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_consumer_tools_military_financial_lifecycle_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/consumer-tools/military-financial-lifecycle/",
         "desktop": {
@@ -5003,32 +4980,32 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_ask_cfpb_what_should_i_do_when_a_debt_collector_contacts_me_en_1695_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-when-a-debt-collector-contacts-me-en-1695/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/consumer-tools/military-financial-lifecycle/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_ask_cfpb_what_should_i_do_when_a_debt_collector_contacts_me_en_1695_-2026_11_07_00_17_00.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_consumer_tools_military_financial_lifecycle_-2026_12_09_00_17_28.report.json",
           "summary": {
-            "performance": 0.98,
-            "accessibility": 1,
+            "performance": 1,
+            "accessibility": 0.98,
             "best-practices": 1,
-            "seo": 1,
+            "seo": 0.92,
             "pwa": 0.44
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_ask_cfpb_what_should_i_do_when_a_debt_collector_contacts_me_en_1695_-2026_11_07_00_33_03.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_consumer_tools_military_financial_lifecycle_-2026_12_09_00_31_53.report.json",
           "summary": {
-            "performance": 1,
-            "accessibility": 1,
+            "performance": 0.94,
+            "accessibility": 0.98,
             "best-practices": 1,
-            "seo": 1,
+            "seo": 0.93,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_ask_cfpb_what_should_i_do_when_a_debt_collector_contacts_me_en_1695_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-when-a-debt-collector-contacts-me-en-1695/",
         "desktop": {
@@ -5718,15 +5695,13 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_rural_or_underserved_tool_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/rural-or-underserved-tool/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/ask-cfpb/what-should-i-do-when-a-debt-collector-contacts-me-en-1695/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_rural_or_underserved_tool_-2026_11_07_00_17_35.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_ask_cfpb_what_should_i_do_when_a_debt_collector_contacts_me_en_1695_-2026_12_09_00_18_01.report.json",
           "summary": {
-            "performance": 0.96,
+            "performance": 1,
             "accessibility": 1,
             "best-practices": 1,
             "seo": 1,
@@ -5734,16 +5709,18 @@
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_rural_or_underserved_tool_-2026_11_07_00_33_27.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_ask_cfpb_what_should_i_do_when_a_debt_collector_contacts_me_en_1695_-2026_12_09_00_32_15.report.json",
           "summary": {
-            "performance": 0.89,
+            "performance": 1,
             "accessibility": 1,
             "best-practices": 1,
             "seo": 1,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_rural_or_underserved_tool_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/rural-or-underserved-tool/",
         "desktop": {
@@ -6433,15 +6410,13 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_ask_cfpb_how_do_i_negotiate_a_settlement_with_a_debt_collector_en_1447_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-negotiate-a-settlement-with-a-debt-collector-en-1447/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/rural-or-underserved-tool/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_ask_cfpb_how_do_i_negotiate_a_settlement_with_a_debt_collector_en_1447_-2026_11_07_00_17_47.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_rural_or_underserved_tool_-2026_12_09_00_18_34.report.json",
           "summary": {
-            "performance": 0.89,
+            "performance": 0.93,
             "accessibility": 1,
             "best-practices": 1,
             "seo": 1,
@@ -6449,16 +6424,18 @@
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_ask_cfpb_how_do_i_negotiate_a_settlement_with_a_debt_collector_en_1447_-2026_11_07_00_33_50.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_rural_or_underserved_tool_-2026_12_09_00_33_12.report.json",
           "summary": {
-            "performance": 1,
+            "performance": 0.77,
             "accessibility": 1,
             "best-practices": 1,
             "seo": 1,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_ask_cfpb_how_do_i_negotiate_a_settlement_with_a_debt_collector_en_1447_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-negotiate-a-settlement-with-a-debt-collector-en-1447/",
         "desktop": {
@@ -7148,32 +7125,32 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_about_us_contact_us_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/about-us/contact-us/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-negotiate-a-settlement-with-a-debt-collector-en-1447/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_about_us_contact_us_-2026_11_07_00_19_25.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_ask_cfpb_how_do_i_negotiate_a_settlement_with_a_debt_collector_en_1447_-2026_12_09_00_19_30.report.json",
           "summary": {
-            "performance": 0.88,
-            "accessibility": 0.99,
+            "performance": 0.99,
+            "accessibility": 1,
             "best-practices": 1,
             "seo": 1,
             "pwa": 0.44
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_about_us_contact_us_-2026_11_07_00_35_17.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_ask_cfpb_how_do_i_negotiate_a_settlement_with_a_debt_collector_en_1447_-2026_12_09_00_33_34.report.json",
           "summary": {
-            "performance": 0.96,
-            "accessibility": 0.99,
+            "performance": 1,
+            "accessibility": 1,
             "best-practices": 1,
             "seo": 1,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_about_us_contact_us_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/about-us/contact-us/",
         "desktop": {
@@ -7863,32 +7840,32 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_about_us_newsroom_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/about-us/newsroom/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/about-us/contact-us/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_about_us_newsroom_-2026_11_07_00_19_59.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_about_us_contact_us_-2026_12_09_00_20_26.report.json",
           "summary": {
-            "performance": 1,
+            "performance": 0.88,
             "accessibility": 0.99,
             "best-practices": 1,
-            "seo": 0.92,
+            "seo": 1,
             "pwa": 0.44
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_about_us_newsroom_-2026_11_07_00_35_52.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_about_us_contact_us_-2026_12_09_00_34_40.report.json",
           "summary": {
-            "performance": 0.89,
-            "accessibility": 0.92,
+            "performance": 1,
+            "accessibility": 0.99,
             "best-practices": 1,
-            "seo": 0.93,
+            "seo": 1,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_about_us_newsroom_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/about-us/newsroom/",
         "desktop": {
@@ -8578,32 +8555,32 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_rules_policy_regulations_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/rules-policy/regulations/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/about-us/newsroom/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_rules_policy_regulations_-2026_11_07_00_20_34.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_about_us_newsroom_-2026_12_09_00_20_47.report.json",
           "summary": {
-            "performance": 0.98,
-            "accessibility": 0.98,
+            "performance": 1,
+            "accessibility": 0.99,
             "best-practices": 1,
-            "seo": 1,
+            "seo": 0.92,
             "pwa": 0.44
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_rules_policy_regulations_-2026_11_07_00_36_15.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_about_us_newsroom_-2026_12_09_00_35_26.report.json",
           "summary": {
-            "performance": 0.93,
-            "accessibility": 0.98,
+            "performance": 0.95,
+            "accessibility": 0.92,
             "best-practices": 1,
-            "seo": 0.98,
+            "seo": 0.93,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_rules_policy_regulations_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/rules-policy/regulations/",
         "desktop": {
@@ -9293,32 +9270,32 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_about_us_the_bureau_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/about-us/the-bureau/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/rules-policy/regulations/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_about_us_the_bureau_-2026_11_07_00_20_45.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_rules_policy_regulations_-2026_12_09_00_21_32.report.json",
           "summary": {
-            "performance": 1,
-            "accessibility": 1,
+            "performance": 0.93,
+            "accessibility": 0.98,
             "best-practices": 1,
-            "seo": 0.92,
+            "seo": 1,
             "pwa": 0.44
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_about_us_the_bureau_-2026_11_07_00_36_49.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_rules_policy_regulations_-2026_12_09_00_36_10.report.json",
           "summary": {
-            "performance": 0.91,
-            "accessibility": 0.92,
+            "performance": 0.93,
+            "accessibility": 0.98,
             "best-practices": 1,
-            "seo": 0.93,
+            "seo": 0.98,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_about_us_the_bureau_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/about-us/the-bureau/",
         "desktop": {
@@ -10008,32 +9985,32 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_enforcement_actions_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/enforcement/actions/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/about-us/the-bureau/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_enforcement_actions_-2026_11_07_00_21_43.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_about_us_the_bureau_-2026_12_09_00_22_04.report.json",
           "summary": {
-            "performance": 0.97,
-            "accessibility": 0.99,
+            "performance": 1,
+            "accessibility": 1,
             "best-practices": 1,
             "seo": 0.92,
             "pwa": 0.44
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_enforcement_actions_-2026_11_07_00_37_24.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_about_us_the_bureau_-2026_12_09_00_36_32.report.json",
           "summary": {
-            "performance": 0.99,
-            "accessibility": 0.99,
+            "performance": 0.91,
+            "accessibility": 0.92,
             "best-practices": 1,
             "seo": 0.93,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_enforcement_actions_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/enforcement/actions/",
         "desktop": {
@@ -10723,32 +10700,32 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_ask_cfpb_where_can_i_get_my_credit_scores_en_316_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/ask-cfpb/where-can-i-get-my-credit-scores-en-316/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/enforcement/actions/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_ask_cfpb_where_can_i_get_my_credit_scores_en_316_-2026_11_07_00_22_52.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_enforcement_actions_-2026_12_09_00_22_37.report.json",
           "summary": {
-            "performance": 0.95,
+            "performance": 0.99,
             "accessibility": 0.99,
             "best-practices": 1,
-            "seo": 1,
+            "seo": 0.92,
             "pwa": 0.44
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_ask_cfpb_where_can_i_get_my_credit_scores_en_316_-2026_11_07_00_38_45.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_enforcement_actions_-2026_12_09_00_37_15.report.json",
           "summary": {
             "performance": 1,
             "accessibility": 0.99,
             "best-practices": 1,
-            "seo": 1,
+            "seo": 0.93,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_ask_cfpb_where_can_i_get_my_credit_scores_en_316_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/ask-cfpb/where-can-i-get-my-credit-scores-en-316/",
         "desktop": {
@@ -11438,15 +11415,13 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_ask_cfpb_how_do_i_dispute_an_error_on_my_credit_report_en_314_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/ask-cfpb/where-can-i-get-my-credit-scores-en-316/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_ask_cfpb_how_do_i_dispute_an_error_on_my_credit_report_en_314_-2026_11_07_00_23_15.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_ask_cfpb_where_can_i_get_my_credit_scores_en_316_-2026_12_09_00_23_31.report.json",
           "summary": {
-            "performance": 0.96,
+            "performance": 0.95,
             "accessibility": 0.99,
             "best-practices": 1,
             "seo": 1,
@@ -11454,16 +11429,18 @@
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_ask_cfpb_how_do_i_dispute_an_error_on_my_credit_report_en_314_-2026_11_07_00_39_19.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_ask_cfpb_where_can_i_get_my_credit_scores_en_316_-2026_12_09_00_38_12.report.json",
           "summary": {
-            "performance": 0.97,
+            "performance": 1,
             "accessibility": 0.99,
             "best-practices": 1,
             "seo": 1,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_ask_cfpb_how_do_i_dispute_an_error_on_my_credit_report_en_314_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
         "desktop": {
@@ -12153,32 +12130,32 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_housing_housing_insecurity_help_for_renters_what_to_do_if_youre_facing_eviction_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/housing/housing-insecurity/help-for-renters/what-to-do-if-youre-facing-eviction/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-dispute-an-error-on-my-credit-report-en-314/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_housing_housing_insecurity_help_for_renters_what_to_do_if_youre_facing_eviction_-2026_11_07_00_23_49.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_ask_cfpb_how_do_i_dispute_an_error_on_my_credit_report_en_314_-2026_12_09_00_24_05.report.json",
           "summary": {
-            "performance": 0.97,
-            "accessibility": 1,
+            "performance": 0.96,
+            "accessibility": 0.99,
             "best-practices": 1,
-            "seo": 0.92,
+            "seo": 1,
             "pwa": 0.44
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_housing_housing_insecurity_help_for_renters_what_to_do_if_youre_facing_eviction_-2026_11_07_00_40_05.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_ask_cfpb_how_do_i_dispute_an_error_on_my_credit_report_en_314_-2026_12_09_00_38_34.report.json",
           "summary": {
-            "performance": 0.85,
-            "accessibility": 0.92,
+            "performance": 0.97,
+            "accessibility": 0.99,
             "best-practices": 1,
-            "seo": 0.93,
+            "seo": 1,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_housing_housing_insecurity_help_for_renters_what_to_do_if_youre_facing_eviction_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/housing/housing-insecurity/help-for-renters/what-to-do-if-youre-facing-eviction/",
         "desktop": {
@@ -12868,32 +12845,32 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_data_research_consumer_complaints_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/housing/housing-insecurity/help-for-renters/what-to-do-if-youre-facing-eviction/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_data_research_consumer_complaints_-2026_11_07_00_24_35.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_housing_housing_insecurity_help_for_renters_what_to_do_if_youre_facing_eviction_-2026_12_09_00_25_00.report.json",
           "summary": {
-            "performance": 0.93,
-            "accessibility": 0.98,
+            "performance": 0.98,
+            "accessibility": 1,
             "best-practices": 1,
-            "seo": 1,
+            "seo": 0.92,
             "pwa": 0.44
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_data_research_consumer_complaints_-2026_11_07_00_40_17.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_housing_housing_insecurity_help_for_renters_what_to_do_if_youre_facing_eviction_-2026_12_09_00_39_19.report.json",
           "summary": {
-            "performance": 0.93,
-            "accessibility": 0.98,
-            "best-practices": 0.92,
-            "seo": 1,
+            "performance": 0.89,
+            "accessibility": 0.92,
+            "best-practices": 1,
+            "seo": 0.93,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_data_research_consumer_complaints_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
         "desktop": {
@@ -13583,13 +13560,11 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_rules_policy_regulations_1026_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/data-research/consumer-complaints/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_rules_policy_regulations_1026_-2026_11_07_00_24_47.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_data_research_consumer_complaints_-2026_12_09_00_25_11.report.json",
           "summary": {
             "performance": 0.96,
             "accessibility": 0.98,
@@ -13599,16 +13574,18 @@
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_rules_policy_regulations_1026_-2026_11_07_00_41_04.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_data_research_consumer_complaints_-2026_12_09_00_39_42.report.json",
           "summary": {
-            "performance": 0.8,
+            "performance": 0.93,
             "accessibility": 0.98,
-            "best-practices": 1,
+            "best-practices": 0.92,
             "seo": 1,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_rules_policy_regulations_1026_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/",
         "desktop": {
@@ -14298,32 +14275,32 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_ask_cfpb_how_do_i_get_a_free_copy_of_my_credit_reports_en_5_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-free-copy-of-my-credit-reports-en-5/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_ask_cfpb_how_do_i_get_a_free_copy_of_my_credit_reports_en_5_-2026_11_07_00_25_46.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_rules_policy_regulations_1026_-2026_12_09_00_25_44.report.json",
           "summary": {
-            "performance": 1,
-            "accessibility": 0.99,
+            "performance": 0.97,
+            "accessibility": 0.98,
             "best-practices": 1,
             "seo": 1,
             "pwa": 0.44
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_ask_cfpb_how_do_i_get_a_free_copy_of_my_credit_reports_en_5_-2026_11_07_00_41_27.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_rules_policy_regulations_1026_-2026_12_09_00_40_27.report.json",
           "summary": {
-            "performance": 1,
-            "accessibility": 0.99,
+            "performance": 0.85,
+            "accessibility": 0.98,
             "best-practices": 1,
             "seo": 1,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_ask_cfpb_how_do_i_get_a_free_copy_of_my_credit_reports_en_5_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-free-copy-of-my-credit-reports-en-5/",
         "desktop": {
@@ -15013,32 +14990,32 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_ask_cfpb_does_a_persons_debt_go_away_when_they_die_en_1463_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/ask-cfpb/does-a-persons-debt-go-away-when-they-die-en-1463/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-a-free-copy-of-my-credit-reports-en-5/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_ask_cfpb_does_a_persons_debt_go_away_when_they_die_en_1463_-2026_11_07_00_25_58.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_ask_cfpb_how_do_i_get_a_free_copy_of_my_credit_reports_en_5_-2026_12_09_00_26_17.report.json",
           "summary": {
-            "performance": 1,
-            "accessibility": 1,
+            "performance": 0.94,
+            "accessibility": 0.99,
             "best-practices": 1,
             "seo": 1,
             "pwa": 0.44
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_ask_cfpb_does_a_persons_debt_go_away_when_they_die_en_1463_-2026_11_07_00_42_30.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_ask_cfpb_how_do_i_get_a_free_copy_of_my_credit_reports_en_5_-2026_12_09_00_40_48.report.json",
           "summary": {
-            "performance": 1,
-            "accessibility": 1,
+            "performance": 0.99,
+            "accessibility": 0.99,
             "best-practices": 1,
             "seo": 1,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_ask_cfpb_does_a_persons_debt_go_away_when_they_die_en_1463_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/ask-cfpb/does-a-persons-debt-go-away-when-they-die-en-1463/",
         "desktop": {
@@ -15728,13 +15705,11 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_rules_policy_regulations_search_regulations_results_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/rules-policy/regulations/search-regulations/results/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/ask-cfpb/does-a-persons-debt-go-away-when-they-die-en-1463/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_rules_policy_regulations_search_regulations_results_-2026_11_07_00_26_45.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_ask_cfpb_does_a_persons_debt_go_away_when_they_die_en_1463_-2026_12_09_00_27_29.report.json",
           "summary": {
             "performance": 1,
             "accessibility": 1,
@@ -15744,16 +15719,18 @@
           }
         },
         "mobile": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_rules_policy_regulations_search_regulations_results_-2026_11_07_00_43_16.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_ask_cfpb_does_a_persons_debt_go_away_when_they_die_en_1463_-2026_12_09_00_41_44.report.json",
           "summary": {
-            "performance": 0.95,
+            "performance": 1,
             "accessibility": 1,
             "best-practices": 1,
             "seo": 1,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_rules_policy_regulations_search_regulations_results_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/rules-policy/regulations/search-regulations/results/",
         "desktop": {
@@ -16443,22 +16420,32 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_archive_newsroom_cfpb_finalizes_rule_to_remove_medical_bills_from_credit_reports_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/archive/newsroom/cfpb-finalizes-rule-to-remove-medical-bills-from-credit-reports/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/rules-policy/regulations/search-regulations/results/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_archive_newsroom_cfpb_finalizes_rule_to_remove_medical_bills_from_credit_reports_-2026_11_07_00_34_54.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_rules_policy_regulations_search_regulations_results_-2026_12_09_00_28_02.report.json",
           "summary": {
-            "performance": 0.95,
-            "accessibility": 0.98,
+            "performance": 1,
+            "accessibility": 1,
+            "best-practices": 1,
+            "seo": 1,
+            "pwa": 0.44
+          }
+        },
+        "mobile": {
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_rules_policy_regulations_search_regulations_results_-2026_12_09_00_42_07.report.json",
+          "summary": {
+            "performance": 0.99,
+            "accessibility": 1,
             "best-practices": 1,
             "seo": 1,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_archive_newsroom_cfpb_finalizes_rule_to_remove_medical_bills_from_credit_reports_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/archive/newsroom/cfpb-finalizes-rule-to-remove-medical-bills-from-credit-reports/",
         "desktop": {
@@ -16848,22 +16835,22 @@
             "pwa": 0.5
           }
         }
-      }
-    },
-    "www_consumerfinance_gov-_housing_housing_insecurity_help_for_homeowners_": {
-      "2026_11_07": {
-        "url": "https://www.consumerfinance.gov/housing/housing-insecurity/help-for-homeowners/",
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/archive/newsroom/cfpb-finalizes-rule-to-remove-medical-bills-from-credit-reports/",
         "desktop": {
-          "jsonPath": "2026-11-07T00:43:27.526Z/www_consumerfinance_gov-_housing_housing_insecurity_help_for_homeowners_-2026_11_07_00_38_21.report.json",
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_archive_newsroom_cfpb_finalizes_rule_to_remove_medical_bills_from_credit_reports_-2026_12_09_00_34_29.report.json",
           "summary": {
-            "performance": 0.62,
-            "accessibility": 0.92,
+            "performance": 0.96,
+            "accessibility": 0.98,
             "best-practices": 1,
-            "seo": 0.93,
+            "seo": 1,
             "pwa": 0.5
           }
         }
-      },
+      }
+    },
+    "www_consumerfinance_gov-_housing_housing_insecurity_help_for_homeowners_": {
       "2026_11_08": {
         "url": "https://www.consumerfinance.gov/housing/housing-insecurity/help-for-homeowners/",
         "desktop": {
@@ -17247,6 +17234,19 @@
           "jsonPath": "2026-12-08T00:41:51.568Z/www_consumerfinance_gov-_housing_housing_insecurity_help_for_homeowners_-2026_12_08_00_36_54.report.json",
           "summary": {
             "performance": 0.73,
+            "accessibility": 0.92,
+            "best-practices": 1,
+            "seo": 0.93,
+            "pwa": 0.5
+          }
+        }
+      },
+      "2026_12_09": {
+        "url": "https://www.consumerfinance.gov/housing/housing-insecurity/help-for-homeowners/",
+        "desktop": {
+          "jsonPath": "2026-12-09T00:42:39.129Z/www_consumerfinance_gov-_housing_housing_insecurity_help_for_homeowners_-2026_12_09_00_37_49.report.json",
+          "summary": {
+            "performance": 0.81,
             "accessibility": 0.92,
             "best-practices": 1,
             "seo": 0.93,
